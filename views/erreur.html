@@ -1,0 +1,6 @@
+{# erreur.html : page affichée quand Redis ou la blockchain ne répond pas, ou quand le contrat refuse #}
+{% extends "base.html" %}                 {# reprend la mise en page commune #}
+{% block contenu %}                       {# début du contenu propre à cette page #}
+<h2>{{ titre }}</h2>                      {# titre et message choisis par le contrôleur #}
+<p>{{ message }}</p>
+{% endblock %}                            {# fin du contenu de la page #}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.terraform/
+*.tfstate*
+# TP 6 : Hardhat (bibliothèques téléchargées et fichiers recréés à chaque compilation)
+node_modules/
+blockchain/artifacts/
+blockchain/cache/
+# Environment secrets
+.env.*
+!.env.example
+
+# Python environments
+venv/
+env/
